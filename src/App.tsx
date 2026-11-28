@@ -5,30 +5,30 @@ import FestiveVisual from './components/FestiveVisual'
 const chapters = [
   {
 	heading: 'Veselé Vianoce, Terezka moja! ❤️',
-	body: 'Aj keď dnes nemôžeme byť spolu, chcel som ti aspoň takto poslať kúsok vianočnej atmosféry a niečo malé, čo som pripravil len pre teba. 🥰',
+	body: 'Aj keď dnes nemôžeme byť spolu, chcel som ti aspoň takto poslať kúsok vianočnej atmosféry a niečo malé, čo som pripravil len pre teba 🥰',
 	button: 'Pokračovať 🎄',
   },
   {
-	heading: 'Ježiško má dnes konkurenciu. 😆',
-	body: 'On síce roznáša darčeky po celom svete, ale ja mám jednu veľkú výhodu. Nemusím ich pripravovať pre celý svet. Stačí mi pripraviť jeden pre tú najúžasnejšiu slečnu. ❤️',
+	heading: 'Trochu pomôžem Ježiškovi 😇',
+	body: 'On roznáša darčeky každému, ale ja som sa ho rozhodol odbremeniť od jednej konkrétnej osoby. A to tak, že pripravím darček pre tú najúžasnejšiu slečnu na svete ❤️',
 	button: 'A kto to asi bude? 👀',
   },
   {
 	heading: 'No predsa Ty! 🥰',
-	body: 'A keďže si pre mňa výnimočná, chcel som, aby aj tvoj darček prišiel trochu výnimočným spôsobom. Tak som ti pripravil jednu malú vianočnú záhadu. 😇',
+	body: 'A chcel som, aby aj tvoj darček prišiel rovnako výnimočným spôsobom, ako si aj ty výnimočná ❤️ Tak som ti pripravil jednu malú vianočnú záhadu 😇',
 	button: 'Sem s ňou! 😆',
   },
   {
 	heading: 'Len pre Terezku ❤️',
-	body: 'Tvoj darček je pripravený, ale je zamknutý heslom. Aby si ho mohla otvoriť, musíš si spomenúť na jednu vec z našich spoločných začiatkov. 🥰',
-	question: 'Ktoré miesto sme si spoločne naplánovali navštíviť ešte skôr, než sme sa prvýkrát stretli? 😇',
+	body: 'Tvoj darček je pripravený, ale je zamknutý heslom. Aby si ho mohla otvoriť, musíš si spomenúť na jednu vec z našich spoločných začiatkov 🥰',
+	question: 'V ktorom meste sme boli prvýkrát spolu pozerať na vlaky? 😊',
 	hint: 'Odpoveď je zároveň heslom k tvojmu darčeku. 🔐',
 	button: 'Už viem! 🎁',
   },
 ] as const
 
 function Snowfall() {
-  const flakes = Array.from({ length: 20 }, (_, index) => index)
+  const flakes = Array.from({ length: 100 }, (_, index) => index)
   return (
 	<div className="snowfall" aria-hidden="true">
 	  {flakes.map((index) => (

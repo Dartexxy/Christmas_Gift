@@ -18,7 +18,11 @@ export default function FestiveVisual({ chapter }: FestiveVisualProps) {
   if (chapter === 1) {
 	return (
 	  <div className="delivery-scene" aria-hidden="true">
-		<div className="mini-tree"><span>✦</span></div>
+		<div className="mini-tree">
+		  <span className="mini-tree-star">✦</span>
+		  <i /><i /><i /><i /><i /><i />
+		  <b className="mini-tree-trunk" />
+		</div>
 		<div className="gift gift-small"><span /></div>
 	  </div>
 	)
@@ -43,7 +47,10 @@ export default function FestiveVisual({ chapter }: FestiveVisualProps) {
 
   return (
 	<div className="final-gift-scene" aria-hidden="true">
-	  <div className="open-gift"><span className="lid" /><span className="box" /></div>
+	  <div className="open-gift">
+		<span className="gift-lid" />
+		<span className="gift-box" />
+	  </div>
 	  <div className="glow-envelope"><span>♥</span></div>
 	  {Array.from({ length: 7 }, (_, index) => <i className="floating-heart" key={index}>♥</i>)}
 	</div>
