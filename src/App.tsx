@@ -15,14 +15,14 @@ const chapters = [
   },
   {
 	heading: 'No predsa Ty! 🥰',
-	body: 'A chcel som, aby aj tvoj darček prišiel rovnako výnimočným spôsobom, ako si aj ty výnimočná ❤️ Tak som ti pripravil jednu malú vianočnú záhadu 😇',
+	body: 'A chcel som, aby tvoj darček prišiel rovnako výnimočným spôsobom, ako si aj ty výnimočná ❤️ Tak som ti pripravil jednu malú vianočnú záhadu 😇',
 	button: 'Sem s ňou! 😆',
   },
   {
 	heading: 'Len pre Terezku ❤️',
 	body: 'Tvoj darček je pripravený, ale je zamknutý heslom. Aby si ho mohla otvoriť, musíš si spomenúť na jednu vec z našich spoločných začiatkov 🥰',
 	question: 'V ktorom meste sme boli prvýkrát spolu pozerať na vlaky? 😊',
-	hint: 'Odpoveď je zároveň heslom k tvojmu darčeku. 🔐',
+	hint: 'Odpoveď je zároveň heslom k tvojmu darčeku 🔐',
 	button: 'Už viem! 🎁',
   },
 ] as const
@@ -85,7 +85,7 @@ export default function App() {
 		  step={4}
 		  total={total}
 		  heading="Tvoj darček je tu! 🎄❤️"
-		  body="Tak a teraz už len stačí stiahnuť darček, zadať správne heslo a nechať sa prekvapiť. 🥰 Dúfam, že ti urobí aspoň takú radosť, akú mne urobilo jeho pripravovanie. ❤️"
+		  body="Tak a teraz už len stačí stiahnuť darček, zadať správne heslo a nechať sa prekvapiť 🥰 Dúfam, že ti urobí aspoň takú radosť, akú mne urobilo jeho pripravovanie ❤️"
 		>
 		  <FestiveVisual chapter={4} />
 		  <div className="gift-actions">
@@ -97,6 +97,7 @@ export default function App() {
 			  🎁 Stiahnuť darček
 			</a>
 			<p className="password-note">Heslo je odpoveď na otázku z predchádzajúcej stránky. 😇</p>
+			<p className="password-note">Začína sa veľkým písmenom a píše sa bez diakritiky.</p>
 			<button className="button button-secondary" type="button" onClick={replay}>
 			  Pozrieť si prianie ešte raz ❤️
 			</button>
